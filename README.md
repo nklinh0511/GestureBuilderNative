@@ -1,0 +1,1 @@
+This is a React Native app meant to accompany my Gesture Builder website. This app takes in user input that allows users to submit custom finger directions and degree of finger curls to create custom hand gestures that will be recognized by the website. This project was done as a 2-week class project and will be updated soon to finalized. 
